@@ -1,0 +1,9 @@
+{
+  "name": "บริหารงานบำรุงรักษาถนน",
+  "short_name": "บำรุงรักษาถนน",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "theme_color": "#17324d",
+  "background_color": "#f4f6f8",
+  "lang": "th"
+}
